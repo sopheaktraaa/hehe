@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6d7dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+.card {
+  background: #eeeeee;
+  padding: 40px;
+  border-radius: 25px;
+  width: 380px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.cute-img {
+  width: 120px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+h2 {
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.buttons {
+  position: relative;
+  height: 120px;
+}
+
+/* Base button */
+button {
+  padding: 12px 26px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: absolute;
+}
+
+/* YES */
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+  left: 50%;
+  top: 50%;
+  transform: translate(-70px, -50%);
+  z-index: 2;
+}
+
+/* NO */
+#noBtn {
+  background: #cfcfcf;
+  left: 50%;
+  top: 50%;
+  transform: translate(70px, -50%);
+}
